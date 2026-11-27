@@ -1,0 +1,28 @@
+Imagem  Tesseract   EasyOCR     Iguais
+----------------------------------------
+1.JPG   IFA1T95     IFA1T95     sim
+2.JPG   ME          NEV1C08     nao
+3.JPG   LYZ2Z18     IVZ2Z18     nao
+4.JPG   QOW9N47     QON0N12     nao
+5.JPG   SS          US4U052     nao
+6.JPG   EYL5K72     TWL5X75     nao
+7.JPG   SE          LX2J        nao
+8.JPG   XHY6U29     XHV6U29     nao
+9.JPG   AOA4J11     AOA4J16     nao
+10.JPG  PBU2E22     PDU7G22     nao
+11.JPG  MNL5U18     MNL3U98     nao
+12.JPG  JET7G88     JET7G88     sim
+13.JPG  ABP5Q59     ABP8089     nao
+14.JPG  PHI5H06     PHI8H00     nao
+15.JPG  THY7E19     THY2E19     nao
+16.JPG  UHK5055     UXK5O55     nao
+17.JPG  NZQ3M77     NZQ3M27     nao
+18.JPG  DAS5E56     XDA5E50     nao
+19.JPG  ESI4193     ESI4I93     nao
+20.JPG  2EB         ISS7244     nao
+
+RESUMO
+----------------------------------------
+Tesseract: 16/20 placas com formato válido (80%) | tempo médio por leitura: 0.499s
+EasyOCR: 18/20 placas com formato válido (90%) | tempo médio por leitura: 1.917s
+Concordância entre os dois OCRs: 2/20
